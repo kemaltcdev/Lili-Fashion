@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    --color-charcoal: 26 26 26;
+    --color-cream: 245 240 235;
+    --color-gold: 201 169 110;
+    --color-taupe: 139 115 85;
+    --color-deep-brown: 44 44 44;
+    --color-pure-white: 255 255 255;
+    --color-soft-gray: 232 226 219;
+  }
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased selection:bg-gold selection:text-white;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
